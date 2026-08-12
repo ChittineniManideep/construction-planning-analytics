@@ -1,0 +1,16 @@
+project_id,project_name,project_type,total_budget_eur,planned_duration_weeks,pct_complete
+PRJ7000,Residential Project 1,Residential,10200000.0,91,0.886
+PRJ7001,Residential Project 2,Residential,13120000.0,53,0.104
+PRJ7002,Infrastructure Project 3,Infrastructure,58670000.0,28,0.531
+PRJ7003,Residential Project 4,Residential,7780000.0,78,0.364
+PRJ7004,Residential Project 5,Residential,20600000.0,70,0.621
+PRJ7005,Residential Project 6,Residential,18990000.0,44,0.16
+PRJ7006,Residential Project 7,Residential,21680000.0,45,0.683
+PRJ7007,Infrastructure Project 8,Infrastructure,27180000.0,84,0.201
+PRJ7008,Residential Project 9,Residential,16530000.0,45,0.549
+PRJ7009,Commercial Fit-Out Project 10,Commercial Fit-Out,17360000.0,98,0.436
+PRJ7010,Residential Project 11,Residential,11510000.0,67,0.05
+PRJ7011,Mixed-Use Project 12,Mixed-Use,12030000.0,59,0.714
+PRJ7012,Residential Project 13,Residential,20820000.0,25,0.34
+PRJ7013,Residential Project 14,Residential,16210000.0,63,0.328
+PRJ7014,Commercial Fit-Out Project 15,Commercial Fit-Out,22760000.0,38,0.096

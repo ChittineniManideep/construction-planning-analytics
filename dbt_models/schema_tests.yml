@@ -1,0 +1,31 @@
+version: 2
+
+models:
+  - name: mart_project_evm
+    columns:
+      - name: project_id
+        tests: [unique, not_null]
+      - name: cost_performance_index
+        tests:
+          - dbt_utils.accepted_range:
+              min_value: 0
+              max_value: 3
+              inclusive: true
+      - name: schedule_performance_index
+        tests:
+          - dbt_utils.accepted_range:
+              min_value: 0
+              max_value: 3
+              inclusive: true
+
+  - name: stg_costs
+    columns:
+      - name: project_id
+        tests:
+          - relationships:
+              to: source('raw', 'projects')
+              field: project_id
+      - name: actual_cost_eur
+        tests:
+          - dbt_utils.accepted_range:
+              min_value: 0

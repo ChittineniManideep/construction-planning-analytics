@@ -1,0 +1,106 @@
+project_id,wbs_phase,baseline_start_week,baseline_finish_week,pct_complete,task_status
+PRJ7000,Enabling Works,12,25,0.482,In Progress
+PRJ7000,Substructure,49,63,0.753,In Progress
+PRJ7000,Superstructure,22,37,0.767,In Progress
+PRJ7000,Envelope,11,27,0.962,In Progress
+PRJ7000,MEP Fit-Out,5,19,0.78,In Progress
+PRJ7000,Finishes,45,56,0.716,In Progress
+PRJ7000,Handover,42,58,0.736,In Progress
+PRJ7001,Enabling Works,28,33,0.153,In Progress
+PRJ7001,Substructure,18,23,0.0,Not Started
+PRJ7001,Superstructure,14,20,0.117,In Progress
+PRJ7001,Envelope,33,39,0.0,Not Started
+PRJ7001,MEP Fit-Out,22,28,0.26,In Progress
+PRJ7001,Finishes,1,10,0.02,In Progress
+PRJ7001,Handover,11,16,0.0,Not Started
+PRJ7002,Enabling Works,3,6,0.293,In Progress
+PRJ7002,Substructure,0,4,0.504,In Progress
+PRJ7002,Superstructure,3,6,0.351,In Progress
+PRJ7002,Envelope,5,8,0.675,In Progress
+PRJ7002,MEP Fit-Out,1,5,0.598,In Progress
+PRJ7002,Finishes,15,18,0.572,In Progress
+PRJ7002,Handover,6,9,0.361,In Progress
+PRJ7003,Enabling Works,13,26,0.45,In Progress
+PRJ7003,Substructure,28,38,0.341,In Progress
+PRJ7003,Superstructure,49,62,0.42,In Progress
+PRJ7003,Envelope,3,16,0.649,In Progress
+PRJ7003,MEP Fit-Out,6,14,0.342,In Progress
+PRJ7003,Finishes,53,67,0.246,In Progress
+PRJ7003,Handover,22,31,0.457,In Progress
+PRJ7004,Enabling Works,22,29,0.578,In Progress
+PRJ7004,Substructure,31,40,0.551,In Progress
+PRJ7004,Superstructure,21,30,0.412,In Progress
+PRJ7004,Envelope,34,42,0.917,In Progress
+PRJ7004,MEP Fit-Out,5,14,0.461,In Progress
+PRJ7004,Finishes,44,51,0.602,In Progress
+PRJ7004,Handover,35,42,0.713,In Progress
+PRJ7005,Enabling Works,24,28,0.3,In Progress
+PRJ7005,Substructure,13,18,0.623,In Progress
+PRJ7005,Superstructure,24,30,0.259,In Progress
+PRJ7005,Envelope,26,31,0.193,In Progress
+PRJ7005,MEP Fit-Out,4,10,0.107,In Progress
+PRJ7005,Finishes,29,34,0.288,In Progress
+PRJ7005,Handover,16,21,0.059,In Progress
+PRJ7006,Enabling Works,15,20,0.827,In Progress
+PRJ7006,Substructure,16,22,0.723,In Progress
+PRJ7006,Superstructure,12,18,0.497,In Progress
+PRJ7006,Envelope,17,22,0.93,In Progress
+PRJ7006,MEP Fit-Out,9,16,0.724,In Progress
+PRJ7006,Finishes,26,32,0.748,In Progress
+PRJ7006,Handover,14,21,0.679,In Progress
+PRJ7007,Enabling Works,15,25,0.113,In Progress
+PRJ7007,Substructure,8,19,0.29,In Progress
+PRJ7007,Superstructure,35,49,0.237,In Progress
+PRJ7007,Envelope,26,35,0.225,In Progress
+PRJ7007,MEP Fit-Out,21,29,0.002,In Progress
+PRJ7007,Finishes,20,33,0.251,In Progress
+PRJ7007,Handover,43,52,0.276,In Progress
+PRJ7008,Enabling Works,15,20,0.779,In Progress
+PRJ7008,Substructure,11,15,0.688,In Progress
+PRJ7008,Superstructure,21,26,0.502,In Progress
+PRJ7008,Envelope,13,20,0.744,In Progress
+PRJ7008,MEP Fit-Out,5,10,0.507,In Progress
+PRJ7008,Finishes,19,27,0.683,In Progress
+PRJ7008,Handover,9,14,0.454,In Progress
+PRJ7009,Enabling Works,40,51,0.128,In Progress
+PRJ7009,Substructure,24,37,0.364,In Progress
+PRJ7009,Superstructure,58,72,0.604,In Progress
+PRJ7009,Envelope,5,20,0.497,In Progress
+PRJ7009,MEP Fit-Out,10,23,0.628,In Progress
+PRJ7009,Finishes,25,39,0.449,In Progress
+PRJ7009,Handover,40,56,0.674,In Progress
+PRJ7010,Enabling Works,37,45,0.0,Not Started
+PRJ7010,Substructure,6,13,0.0,Not Started
+PRJ7010,Superstructure,37,43,0.0,Not Started
+PRJ7010,Envelope,33,45,0.047,In Progress
+PRJ7010,MEP Fit-Out,34,43,0.0,Not Started
+PRJ7010,Finishes,41,52,0.023,In Progress
+PRJ7010,Handover,27,39,0.063,In Progress
+PRJ7011,Enabling Works,5,14,0.544,In Progress
+PRJ7011,Substructure,30,38,0.897,In Progress
+PRJ7011,Superstructure,9,15,0.56,In Progress
+PRJ7011,Envelope,29,35,0.736,In Progress
+PRJ7011,MEP Fit-Out,27,37,0.839,In Progress
+PRJ7011,Finishes,22,32,0.683,In Progress
+PRJ7011,Handover,21,29,0.845,In Progress
+PRJ7012,Enabling Works,3,6,0.325,In Progress
+PRJ7012,Substructure,12,15,0.447,In Progress
+PRJ7012,Superstructure,12,15,0.437,In Progress
+PRJ7012,Envelope,11,15,0.375,In Progress
+PRJ7012,MEP Fit-Out,11,14,0.099,In Progress
+PRJ7012,Finishes,13,16,0.318,In Progress
+PRJ7012,Handover,9,13,0.209,In Progress
+PRJ7013,Enabling Works,25,35,0.188,In Progress
+PRJ7013,Substructure,7,16,0.197,In Progress
+PRJ7013,Superstructure,31,41,0.211,In Progress
+PRJ7013,Envelope,25,35,0.245,In Progress
+PRJ7013,MEP Fit-Out,13,20,0.551,In Progress
+PRJ7013,Finishes,5,15,0.474,In Progress
+PRJ7013,Handover,1,12,0.353,In Progress
+PRJ7014,Enabling Works,21,25,0.0,Not Started
+PRJ7014,Substructure,24,30,0.093,In Progress
+PRJ7014,Superstructure,16,19,0.176,In Progress
+PRJ7014,Envelope,20,26,0.294,In Progress
+PRJ7014,MEP Fit-Out,6,12,0.249,In Progress
+PRJ7014,Finishes,6,10,0.014,In Progress
+PRJ7014,Handover,19,25,0.179,In Progress
